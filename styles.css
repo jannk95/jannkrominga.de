@@ -42,3 +42,7 @@
 .city-list span:first-child{grid-column:span 2;color:var(--green)}
 @media(min-width:761px){.hero h1 .nw{white-space:nowrap}}
 .criteria-strip b.sub{flex-basis:100%;font-size:.875rem;font-weight:500;color:var(--muted)}
+.criteria-strip{display:grid;grid-template-columns:1fr auto 1fr}.criteria-strip span:nth-child(2){justify-self:center}.criteria-strip span:nth-child(3){justify-self:end}
+.region-copy>.outside-note{font-size:15px;line-height:1.7;margin-top:20px;color:var(--ink);font-weight:500}
+.map-bottom{font-size:12px;font-weight:700;letter-spacing:.12em;color:#4d5c50}
+@media(max-width:760px){.criteria-strip{grid-template-columns:1fr}.criteria-strip span:nth-child(n){justify-self:start}.map-bottom{font-size:10px}}
