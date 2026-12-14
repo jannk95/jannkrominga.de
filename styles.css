@@ -55,3 +55,5 @@
 @media(max-width:760px){.criteria-strip span{flex-direction:column;align-items:flex-start;gap:2px}}
 @media(max-width:460px){.map-label{top:8px;left:8px;padding:8px 11px}.map-label strong{font-size:13px}.map-label span{font-size:7px}}
 .ic{width:.8em;height:.8em;display:inline-block;vertical-align:-.05em}.btn span .ic,.text-link span .ic{width:16px;height:16px}
+@media(max-width:760px){.section{padding:72px 0}.criteria-strip{margin-top:8px;padding:20px 0;gap:14px}.criteria{padding-bottom:4px}}
+@media(max-width:760px){#ankauf{padding-bottom:40px}}
