@@ -11,7 +11,7 @@ Statische Website (HTML, CSS, JavaScript), kein Build-Schritt. Veröffentlichung
 - `CNAME` – eigene Domain für GitHub Pages
 
 ## Formular
-Versand über Web3Forms an ankauf@jannkromminga.de. In `index.html` steht im Feld `access_key` der Platzhalter `ZUGANGSSCHLUESSEL`. Solange der Platzhalter dort steht, sendet das Formular nichts und verweist auf die E-Mail-Adresse.
+Versand über Web3Forms an ankauf@jannkromminga.de. Der öffentliche Web3Forms-Schlüssel steht in `index.html` im Feld `access_key` (er ist zum Einbetten gedacht). Die Empfängeradresse legt das Web3Forms-Konto fest.
 
 ## Lokal ansehen
 Im Ordner `python3 -m http.server 8000` ausführen und http://localhost:8000 öffnen.
