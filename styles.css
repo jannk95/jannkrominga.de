@@ -40,3 +40,4 @@
 .form-status{font-size:12px;line-height:1.5;margin:0;min-height:1em;color:var(--muted)}.form-status[data-art=fehler]{color:#9a3b2b}.form-status[data-art=warten]{color:var(--green)}
 .form-note a{text-decoration:underline}
 .city-list span:first-child{grid-column:span 2;color:var(--green)}
+@media(min-width:761px){.hero h1 .nw{white-space:nowrap}}
