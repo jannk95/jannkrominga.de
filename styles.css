@@ -46,3 +46,5 @@
 .region-copy>.outside-note{font-size:15px;line-height:1.7;margin-top:20px;color:var(--ink);font-weight:500}
 .map-bottom{font-size:12px;font-weight:700;letter-spacing:.12em;color:#4d5c50}
 @media(max-width:760px){.criteria-strip{grid-template-columns:1fr}.criteria-strip span:nth-child(n){justify-self:start}.map-bottom{font-size:10px}}
+.hero{padding-bottom:72px}.eyebrow{font-size:12px;font-weight:800}.hero .eyebrow{font-size:12px}
+@media(max-width:760px){.hero{padding-bottom:44px}.eyebrow{font-size:11px}}
